@@ -4,4 +4,5 @@ To contribute to this project one may need certain knowledge of few technologies
 - `Flask` web-framework for Python (surely it has manuals etc)
 - some idea of HTML, HTTP, JavaScript, CSS to work with web-pages
 - and some idea of SQL to work with database (it's going to be MySQL or Postgres, I think - but probably it's not that important for most of tasks)
+- understanding of Git and experience with GitHub (to create pull-requests for changes) - maybe this tutorial will help: https://try.github.io/
 - at last basic acquaintance with `docker` will help running developers environment on your machine; technically one can do without it, setting up python and database manually (or even proposing small fixes without testing) - however in the end it may appear the docker way was simpler :)
