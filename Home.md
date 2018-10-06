@@ -1,3 +1,5 @@
-Welcome to the abbey2 wiki!
+Here are some important manuals for those who wants to contribute to project.
 
-(we shall fill this page later)
+[[Necessary Skills]]
+
+[[Contributing Hints]]
