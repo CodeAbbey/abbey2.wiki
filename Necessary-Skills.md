@@ -8,5 +8,7 @@ To contribute to this project one may need certain knowledge of few technologies
 - at last basic acquaintance with `docker` will help running developer environment on local machine; technically one can do without it, setting up python and database manually (or even proposing small fixes without testing) - however in the end it may appear the docker way was simpler :)
 - this surely is not mandatory, but some of the things would be easier for those running Linux instead of Windows (so one may consider using virtualbox if necessary).
 
+### Starting
+
 To start with, clone [repo](https://github.com/CodeAbbey/abbey2) and try to launch it (following instructions in `readme`), then check if browser shows the web-page. Regard this preliminary step as an "entrance exam" - when
 one passes it, one probably can do some chores for project (probably we'll have them listed in `issues` later).
